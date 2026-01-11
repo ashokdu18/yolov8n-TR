@@ -1,0 +1,26 @@
+<annotation>
+	<folder>train</folder>
+	<filename>209_10.jpeg</filename>
+	<path>C:\Users\ashok\Downloads\TRSigns\dataset_yolov8\images_mini\train\209_10.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>601</width>
+		<height>601</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>209_10</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>15</xmin>
+			<ymin>15</ymin>
+			<xmax>587</xmax>
+			<ymax>586</ymax>
+		</bndbox>
+	</object>
+</annotation>
